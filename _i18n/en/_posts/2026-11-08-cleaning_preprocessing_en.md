@@ -13,6 +13,8 @@ tags:
   - preprocessing
 ---
 
+(Translated from human written Hungarian into English by using Claude based on a unified glossary.)
+
 ## Preprocessing and data cleaning
 
 Following the [previous blog post](/en/2026/11/03/OCR_legal_dataset_en.html), we were able to turn images into text (OCR), including the documents that had no text layer. Now nothing can stop us from putting the huge dataset to use, right?

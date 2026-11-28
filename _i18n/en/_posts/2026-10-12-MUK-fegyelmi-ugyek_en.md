@@ -10,6 +10,7 @@ tags:
   - data analysis
 ---
 
+(Translated from human written Hungarian into English by using Claude based on a unified glossary.)
 
 Charts and tables of the analysis (in Hungarian): [muk_fegyelmi_ugyek.pdf](/assets/files/2026-10-12-muk_fegyelmi_ugyek.pdf)
 

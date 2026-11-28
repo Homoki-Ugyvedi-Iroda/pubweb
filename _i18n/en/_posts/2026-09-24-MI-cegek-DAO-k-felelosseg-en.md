@@ -12,6 +12,7 @@ tags:
   - Argentina
 ---
 
+(Translated from human written Hungarian into English by using Claude based on a unified glossary.)
 
 The presentation in PDF: [20260924_Szolnok_Homoki_argentin_tvtervezet.pdf](/assets/files/20260924_Szolnok_Homoki_argentin_tvtervezet.pdf)
 

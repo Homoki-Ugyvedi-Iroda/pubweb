@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown Cheat Sheet</title>
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --surface: #ffffff;
+    --text: #1f2328;
+    --muted: #5d6470;
+    --border: #e2ded6;
+    --accent: #1d5fa8;
+    --code-bg: #f3f1ec;
+    --tag-gh: #e7f0fb;
+    --tag-gh-text: #1d5fa8;
+    --tag-pw: #f6ecdf;
+    --tag-pw-text: #8a4b12;
+    --tag-no: #f9e6e6;
+    --tag-no-text: #9b2c2c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #16181c;
+      --surface: #1e2126;
+      --text: #e6e6e3;
+      --muted: #a1a7b0;
+      --border: #33373e;
+      --accent: #7fb0ea;
+      --code-bg: #2a2e35;
+      --tag-gh: #1d3048;
+      --tag-gh-text: #9cc4f0;
+      --tag-pw: #3d2e1c;
+      --tag-pw-text: #f0c18e;
+      --tag-no: #3f2224;
+      --tag-no-text: #f2a7a7;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #16181c;
+    --surface: #1e2126;
+    --text: #e6e6e3;
+    --muted: #a1a7b0;
+    --border: #33373e;
+    --accent: #7fb0ea;
+    --code-bg: #2a2e35;
+    --tag-gh: #1d3048;
+    --tag-gh-text: #9cc4f0;
+    --tag-pw: #3d2e1c;
+    --tag-pw-text: #f0c18e;
+    --tag-no: #3f2224;
+    --tag-no-text: #f2a7a7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.55 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.9rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .lead { color: var(--muted); margin: 0 0 24px; max-width: 70ch; }
+  h2 {
+    font-size: 1.35rem; margin: 48px 0 8px; padding-top: 8px;
+    border-top: 2px solid var(--border);
+  }
+  h3 { font-size: 1.05rem; margin: 28px 0 8px; color: var(--accent); }
+  p.note { color: var(--muted); margin: 4px 0 12px; max-width: 80ch; }
+  a { color: var(--accent); }
+  nav.toc {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    padding: 16px 20px; columns: 3 220px; column-gap: 28px;
+  }
+  nav.toc .group { break-inside: avoid; margin-bottom: 12px; }
+  nav.toc .group > a { font-weight: 600; }
+  nav.toc ul { margin: 4px 0 0; padding-left: 16px; }
+  nav.toc li { margin: 1px 0; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 16px 0 0; color: var(--muted); font-size: 0.9rem; }
+  table {
+    width: 100%; border-collapse: collapse; background: var(--surface);
+    border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+  }
+  th, td { text-align: left; vertical-align: top; padding: 8px 12px; border-top: 1px solid var(--border); }
+  thead th { border-top: 0; background: var(--code-bg); font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+  td:first-child { width: 36%; }
+  code, pre { font-family: Consolas, "Cascadia Mono", "SFMono-Regular", Menlo, monospace; font-size: 0.86rem; }
+  code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+  pre { background: var(--code-bg); margin: 0; padding: 8px 10px; border-radius: 6px; white-space: pre-wrap; overflow-wrap: anywhere; }
+  pre code { background: none; padding: 0; }
+  td small { display: block; color: var(--muted); margin-top: 4px; }
+  .tag { display: inline-block; font-size: 0.72rem; font-weight: 600; padding: 1px 6px; border-radius: 999px; margin-left: 4px; vertical-align: 1px; white-space: nowrap; }
+  .gh { background: var(--tag-gh); color: var(--tag-gh-text); }
+  .pw { background: var(--tag-pw); color: var(--tag-pw-text); }
+  .no { background: var(--tag-no); color: var(--tag-no-text); }
+  .top { font-size: 0.85rem; float: right; font-weight: 400; }
+  @media (max-width: 640px) {
+    table, thead, tbody, tr, th, td { display: block; }
+    thead { display: none; }
+    td:first-child { width: auto; font-weight: 600; border-top: 1px solid var(--border); padding-bottom: 2px; }
+    td:last-child { border-top: 0; padding-top: 2px; }
+  }
+  @media print {
+    body { background: #fff; color: #000; font-size: 11px; }
+    nav.toc { columns: 3; }
+    h2 { break-before: page; }
+    tr { break-inside: avoid; }
+    .top { display: none; }
+  }
+</style>
+</head>
+<body>
+<main id="top">
+
+<h1>Markdown Cheat Sheet</h1>
+<p class="lead">Three parts: (A) Markdown that works almost everywhere, (B) what GitHub adds on top, and (C) the rules and quirks of the homoki.net blog (pubweb: Jekyll with the kramdown converter in GFM mode). Each row reads <em>desired effect</em> → <em>what to type</em>.</p>
+
+<nav class="toc" aria-label="Contents">
+  <div class="group"><a href="#a">A. Generic Markdown</a>
+    <ul>
+      <li><a href="#a-headings">Headings</a></li>
+      <li><a href="#a-paragraphs">Paragraphs and line breaks</a></li>
+      <li><a href="#a-emphasis">Emphasis</a></li>
+      <li><a href="#a-lists">Lists</a></li>
+      <li><a href="#a-links">Links</a></li>
+      <li><a href="#a-images">Images</a></li>
+      <li><a href="#a-quotes">Quotations</a></li>
+      <li><a href="#a-code">Code</a></li>
+      <li><a href="#a-other">Rules, escaping, HTML, comments</a></li>
+    </ul>
+  </div>
+  <div class="group"><a href="#b">B. GitHub specifics</a>
+    <ul>
+      <li><a href="#b-tables">Tables</a></li>
+      <li><a href="#b-text">Text extensions</a></li>
+      <li><a href="#b-links">Links and anchors</a></li>
+      <li><a href="#b-notes">Footnotes and alerts</a></li>
+      <li><a href="#b-blocks">Diagrams, maths, collapsible parts</a></li>
+      <li><a href="#b-social">Issues, PRs and comments only</a></li>
+    </ul>
+  </div>
+  <div class="group"><a href="#c">C. pubweb (homoki.net) posts</a>
+    <ul>
+      <li><a href="#c-files">Files and front matter</a></li>
+      <li><a href="#c-headings">Headings and anchors</a></li>
+      <li><a href="#c-links">Internal and external links</a></li>
+      <li><a href="#c-citations">Citations, asides, quotations</a></li>
+      <li><a href="#c-footnotes">Footnotes (endnotes)</a></li>
+      <li><a href="#c-images">Images and attached files</a></li>
+      <li><a href="#c-tables">Tables and numbers</a></li>
+      <li><a href="#c-typo">Typography the converter changes</a></li>
+      <li><a href="#c-kramdown">kramdown extras</a></li>
+      <li><a href="#c-traps">Traps and pre-publish checks</a></li>
+    </ul>
+  </div>
+  <div class="legend">
+    <span><span class="tag gh">GitHub</span> works on GitHub</span>
+    <span><span class="tag pw">pubweb</span> works on homoki.net</span>
+    <span><span class="tag no">not pubweb</span> does not render on homoki.net</span>
+  </div>
+</nav>
+
+<!-- ============================================================ A -->
+<h2 id="a">A. Generic Markdown <a class="top" href="#top">↑ contents</a></h2>
+<p class="note">CommonMark core: understood by GitHub, kramdown (pubweb), Obsidian, VS Code previews and most other tools.</p>
+
+<h3 id="a-headings">Headings</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Heading levels 1–6</td><td><pre><code># Level 1
+## Level 2
+### Level 3
+#### Level 4 … ###### Level 6</code></pre><small>A space after the <code>#</code> signs is required. Use one level 1 heading per document at most.</small></td></tr>
+    <tr><td>Level 1 or 2 heading, underline style</td><td><pre><code>Title
+=====
+
+Section
+-------</code></pre></td></tr>
+  </tbody>
+</table>
+
+<h3 id="a-paragraphs">Paragraphs and line breaks</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>New paragraph</td><td>One blank line between the two blocks of text<small>A single line break is ignored: the two lines join into one paragraph.</small></td></tr>
+    <tr><td>Line break inside a paragraph</td><td>Two spaces at the end of the line, or a backslash: <code>first line\</code><small>Trailing spaces are invisible and easily lost; the backslash is safer.</small></td></tr>
+  </tbody>
+</table>
+
+<h3 id="a-emphasis">Emphasis</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td><em>Italic</em></td><td><code>*italic*</code> or <code>_italic_</code></td></tr>
+    <tr><td><strong>Bold</strong></td><td><code>**bold**</code> or <code>__bold__</code></td></tr>
+    <tr><td><strong><em>Bold italic</em></strong></td><td><code>***bold italic***</code></td></tr>
+    <tr><td>Emphasis inside a word</td><td><code>un*frigging*believable</code><small>Use <code>*</code>, not <code>_</code>: underscores inside words are left alone.</small></td></tr>
+  </tbody>
+</table>
+
+<h3 id="a-lists">Lists</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Bulleted list</td><td><pre><code>- first
+- second</code></pre><small><code>*</code> and <code>+</code> also work; keep one marker per list.</small></td></tr>
+    <tr><td>Numbered list</td><td><pre><code>1. first
+2. second</code></pre><small>The first number sets the start; the rest may all be <code>1.</code></small></td></tr>
+    <tr><td>Nested list</td><td><pre><code>- item
+  - sub-item (indent to the parent's text)</code></pre></td></tr>
+    <tr><td>Second paragraph inside a list item</td><td><pre><code>1. First paragraph.
+
+   Second paragraph, indented to the text.</code></pre></td></tr>
+    <tr><td>Number followed by a full stop, not a list</td><td><code>2026\. évi</code><small>A line starting with <code>2026. </code> would otherwise become a numbered list.</small></td></tr>
+  </tbody>
+</table>
+
+<h3 id="a-links">Links</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Inline link</td><td><code>[link text](https://example.com)</code></td></tr>
+    <tr><td>Link with hover title</td><td><code>[link text](https://example.com "Title")</code></td></tr>
+    <tr><td>Reference-style link (URL kept at the end)</td><td><pre><code>See the [report][r1].
+
+[r1]: https://example.com/report.pdf</code></pre></td></tr>
+    <tr><td>URL shown as a clickable link</td><td><code>&lt;https://example.com&gt;</code></td></tr>
+    <tr><td>E-mail link</td><td><code>&lt;office@example.com&gt;</code></td></tr>
+    <tr><td>Link to a heading in the same document</td><td><code>[see above](#heading-id)</code><small>How the <code>heading-id</code> is formed differs by tool: see <a href="#b-links">B</a> and <a href="#c-headings">C</a>.</small></td></tr>
+  </tbody>
+</table>
+
+<h3 id="a-images">Images</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Image</td><td><code>![alternative text](path/to/image.jpg)</code><small>The alternative text is read out by screen readers and shown if the image fails.</small></td></tr>
+    <tr><td>Image with hover title</td><td><code>![alt text](image.jpg "Title")</code></td></tr>
+    <tr><td>Clickable image</td><td><code>[![alt text](image.jpg)](https://example.com)</code></td></tr>
+  </tbody>
+</table>
+
+<h3 id="a-quotes">Quotations</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Block quotation</td><td><pre><code>&gt; Quoted text.
+&gt;
+&gt; Second paragraph of the quotation.</code></pre></td></tr>
+    <tr><td>Nested quotation</td><td><code>&gt; &gt; quoted inside a quotation</code></td></tr>
+  </tbody>
+</table>
+
+<h3 id="a-code">Code</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Code inside a sentence</td><td><code>`grep -F`</code></td></tr>
+    <tr><td>Inline code that contains a backtick</td><td><code>`` a ` b ``</code></td></tr>
+    <tr><td>Code block with syntax colouring</td><td><pre><code>```python
+print("hello")
+```</code></pre></td></tr>
+    <tr><td>Code block, old style</td><td>Indent every line by four spaces</td></tr>
+  </tbody>
+</table>
+
+<h3 id="a-other">Rules, escaping, HTML, comments</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Horizontal rule</td><td><code>---</code> on its own line, with a blank line above<small>Without the blank line, <code>---</code> under text makes a level 2 heading.</small></td></tr>
+    <tr><td>Show a Markdown character literally</td><td>Backslash before it: <code>\*</code> <code>\_</code> <code>\#</code> <code>\[</code> <code>\|</code></td></tr>
+    <tr><td>Raw HTML</td><td><code>&lt;sup&gt;2&lt;/sup&gt;</code>, <code>&lt;br&gt;</code><small>Markdown is not processed inside block-level HTML tags.</small></td></tr>
+    <tr><td>Hidden comment</td><td><code>&lt;!-- not shown --&gt;</code><small>It still appears in the page source.</small></td></tr>
+  </tbody>
+</table>
+
+<!-- ============================================================ B -->
+<h2 id="b">B. GitHub specifics <a class="top" href="#top">↑ contents</a></h2>
+<p class="note">GitHub Flavored Markdown (GFM) adds tables, task lists, strikethrough and bare-URL links; github.com renders several further extras. Tags show which of these also work on pubweb.</p>
+
+<h3 id="b-tables">Tables</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Table <span class="tag gh">GitHub</span><span class="tag pw">pubweb</span></td><td><pre><code>| Name | Count |
+|------|------:|
+| BHGY | 222,364 |</code></pre><small>The separator row is required. Outer pipes are optional; columns need not line up.</small></td></tr>
+    <tr><td>Column alignment</td><td><code>|:---|</code> left · <code>|:---:|</code> centre · <code>|---:|</code> right</td></tr>
+    <tr><td>Pipe character inside a cell</td><td><code>\|</code></td></tr>
+    <tr><td>Line break inside a cell</td><td><code>first&lt;br&gt;second</code><small>Cells cannot hold lists or several paragraphs.</small></td></tr>
+  </tbody>
+</table>
+
+<h3 id="b-text">Text extensions</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td><del>Strikethrough</del> <span class="tag gh">GitHub</span><span class="tag pw">pubweb</span></td><td><code>~~deleted~~</code></td></tr>
+    <tr><td>Task list (checkboxes) <span class="tag gh">GitHub</span></td><td><pre><code>- [x] done
+- [ ] to do</code></pre></td></tr>
+    <tr><td>Bare URL becomes a link <span class="tag gh">GitHub</span></td><td><code>https://example.com</code><small>On pubweb, always use <code>[text](url)</code> instead.</small></td></tr>
+    <tr><td>Emoji <span class="tag gh">GitHub</span><span class="tag no">not pubweb</span></td><td><code>:warning:</code></td></tr>
+    <tr><td>Keyboard key</td><td><code>&lt;kbd&gt;Ctrl&lt;/kbd&gt;+&lt;kbd&gt;C&lt;/kbd&gt;</code></td></tr>
+    <tr><td>Superscript, subscript</td><td><code>&lt;sup&gt;2&lt;/sup&gt;</code>, <code>&lt;sub&gt;2&lt;/sub&gt;</code></td></tr>
+  </tbody>
+</table>
+
+<h3 id="b-links">Links and anchors</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Link to another file in the repository</td><td><code>[installation](docs/installation.md)</code><small>Relative to the current file. Works on github.com; GitHub rewrites it to the right branch.</small></td></tr>
+    <tr><td>Link to a heading of the same file</td><td><code>[Képek](#képek-feltöltése)</code><small>GitHub's automatic anchor: lower case, spaces → <code>-</code>, punctuation removed, accented letters <strong>kept</strong>. Repeated headings get <code>-1</code>, <code>-2</code>.</small></td></tr>
+    <tr><td>Link to a heading of another file</td><td><code>[users' guide](docs/users-guide.md#mappa-struktúra)</code></td></tr>
+    <tr><td>Link to a line of code</td><td>Copy the permalink from GitHub: <code>…/blob/&lt;commit&gt;/file.py#L10-L20</code></td></tr>
+    <tr><td>Image from the repository</td><td><code>![logo](assets/images/logos/logo_hu.svg)</code></td></tr>
+  </tbody>
+</table>
+
+<h3 id="b-notes">Footnotes and alerts</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Footnote (endnote) <span class="tag gh">GitHub</span><span class="tag pw">pubweb</span></td><td><pre><code>Text with a note.[^1]
+
+[^1]: The note, shown at the end.</code></pre><small>Labels may be words: <code>[^hunspell]</code>. Notes are numbered by first use, whatever the label.</small></td></tr>
+    <tr><td>Highlighted note box <span class="tag gh">GitHub</span><span class="tag no">not pubweb</span></td><td><pre><code>&gt; [!NOTE]
+&gt; Useful information.</code></pre><small>Also <code>[!TIP]</code>, <code>[!IMPORTANT]</code>, <code>[!WARNING]</code>, <code>[!CAUTION]</code>. On pubweb it shows as a plain quotation with the marker text.</small></td></tr>
+  </tbody>
+</table>
+
+<h3 id="b-blocks">Diagrams, maths, collapsible parts</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Diagram <span class="tag gh">GitHub</span><span class="tag no">not pubweb</span></td><td><pre><code>```mermaid
+flowchart LR
+  A[PDF] --&gt; B[OCR] --&gt; C[text]
+```</code></pre><small>On pubweb, export the diagram as PNG and insert it as an image.</small></td></tr>
+    <tr><td>Maths <span class="tag gh">GitHub</span><span class="tag no">not pubweb</span></td><td><code>$e = mc^2$</code> inline; <code>$$ … $$</code> or <code>```math</code> as a block</td></tr>
+    <tr><td>Collapsible section <span class="tag gh">GitHub</span></td><td><pre><code>&lt;details&gt;
+&lt;summary&gt;Click to open&lt;/summary&gt;
+
+Hidden **Markdown** text.
+
+&lt;/details&gt;</code></pre><small>Blank lines around the content are needed for Markdown to work inside.</small></td></tr>
+  </tbody>
+</table>
+
+<h3 id="b-social">Issues, pull requests and comments only</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Mention (and notify) a person</td><td><code>@username</code><small>Write it in backticks if you do not want to notify anyone.</small></td></tr>
+    <tr><td>Link an issue or pull request</td><td><code>#123</code> · other repository: <code>owner/repo#123</code></td></tr>
+    <tr><td>Link a commit</td><td>Paste its SHA: <code>00c46ae</code></td></tr>
+    <tr><td>Close an issue from a pull request</td><td><code>Fixes #123</code> in the description</td></tr>
+    <tr><td>Line break</td><td>A single line break already breaks the line in comments (not in <code>.md</code> files)</td></tr>
+  </tbody>
+</table>
+
+<!-- ============================================================ C -->
+<h2 id="c">C. pubweb (homoki.net) posts <a class="top" href="#top">↑ contents</a></h2>
+<p class="note">The site is built by Jekyll on GitHub Actions with the kramdown converter in GFM mode and the jekyll-multiple-languages-plugin. Posts live in <code>_i18n/hu/_posts/</code> and <code>_i18n/en/_posts/</code>. Rules marked "house rule" are writing conventions of the blog; the rest is how the site behaves.</p>
+
+<h3 id="c-files">Files and front matter</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>New Hungarian / English post</td><td><code>_i18n/hu/_posts/YYYY-MM-DD-slug_hu.md</code><br><code>_i18n/en/_posts/YYYY-MM-DD-slug_en.md</code><small>Same date and slug in both; only the <code>_hu</code> / <code>_en</code> suffix differs. The language switcher relies on this.</small></td></tr>
+    <tr><td>Front matter (Hungarian)</td><td><pre><code>---
+layout: post
+title:  Az információ-visszakeresés …
+date:   2026-11-15 08:00:00 +0200
+author: dr. Homoki Péter
+image: embedding_illustration.jpg
+tags:
+  - információ-visszakeresés
+  - keresés
+---</code></pre><small>English post: translate <code>title</code> and <code>tags</code>, author <code>Dr. Péter Homoki</code>; <code>layout</code>, <code>date</code> and <code>image</code> stay identical.</small></td></tr>
+    <tr><td>Pair two posts whose names do not follow the <code>_hu</code>/<code>_en</code> pattern</td><td><code>translation_url: /2026/09/24/other-version-en.html</code><small>The other version's address without <code>/en</code>, in the front matter of both posts.</small></td></tr>
+    <tr><td>Schedule a post</td><td>Not possible by date alone: the site has <code>future: true</code>, so a future-dated post is published at the next build<small>Keep unfinished posts out of the repository (or out of <code>_posts</code>) until they are ready.</small></td></tr>
+    <tr><td>Keep a file in the repository but off the website</td><td>Start its name with <code>_</code> (like this cheat sheet), or add it to <code>exclude:</code> in <code>_config.yml</code><small>Backups such as <code>post.md.bak</code> do not belong in <code>_posts</code>.</small></td></tr>
+  </tbody>
+</table>
+
+<h3 id="c-headings">Headings and anchors</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Section heading in a post</td><td><code>## Kiértékelés</code><small>House rule: start at <code>##</code> (the title is the level 1 heading); use <code>###</code> for subsections; no trailing spaces.</small></td></tr>
+    <tr><td>Automatic anchor of a heading</td><td><code>## Kiértékelés</code> → <code>#kiértékelés</code><br><code>## 'grep' és a kézi keresés</code> → <code>#grep-és-a-kézi-keresés</code><small>Same rule as GitHub (checked on the live site): lower case, accented letters kept, punctuation removed, spaces → <code>-</code>.</small></td></tr>
+    <tr><td>Short, stable anchor of your own</td><td><code>## Kiértékelés {#kiertekeles}</code><small>Useful when the heading wording may change later, or for a short ASCII link.</small></td></tr>
+    <tr><td>Link to a heading in the same post</td><td><code>[lásd lent](#kiértékelés)</code></td></tr>
+    <tr><td>Link to a heading in another post</td><td><code>[korábban](/2026/11/15/search-information-retrieval_hu.html#kiértékelés)</code></td></tr>
+  </tbody>
+</table>
+
+<h3 id="c-links">Internal and external links</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>External link <span class="tag pw">house rule</span></td><td><code>közzéteszi a [döntéseit](https://www.gvh.hu/dontesek)</code><small>Link a meaningful word of the sentence. No bare URLs, no URL as link text, no <code>[https://…]</code>.</small></td></tr>
+    <tr><td>External link opening in a new tab</td><td><code>[CCBE](https://www.ccbe.eu/){:target="_blank"}</code><small>kramdown attribute list, directly after the link; used in older posts.</small></td></tr>
+    <tr><td>Link to a Hungarian post</td><td><code>[blogbejegyzésben](/2026/11/09/cleaning_preprocessing_hu.html)</code></td></tr>
+    <tr><td>Link to an English post</td><td><code>[previous post](/en/2026/11/09/cleaning_preprocessing_en.html)</code></td></tr>
+    <tr><td>Work out a post's address</td><td><code>/</code>[<code>en/</code>]<code>YYYY/MM/DD/slug.html</code><small>The date comes from the <strong>front-matter <code>date</code></strong>, not from the file name: a file named <code>2026-11-08-…</code> dated <code>2026-11-09</code> lives under <code>/2026/11/09/</code>. No slash after <code>.html</code>.</small></td></tr>
+    <tr><td>Link to a site page</td><td><code>[blog](/blog)</code>, English: <code>[blog](/en/blog)</code></td></tr>
+    <tr><td>Link to an attached file</td><td><code>A csatolt [PDF](/assets/files/2026-10-12-muk_fegyelmi_ugyek.pdf)</code><small>Root-relative path, starting with <code>/</code>.</small></td></tr>
+  </tbody>
+</table>
+
+<h3 id="c-citations">Citations, asides, quotations</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Aside or citation in the text <span class="tag pw">house rule</span></td><td><code>(lásd 6–7., 23. oldal)</code><small>Always round brackets; square brackets are reserved for link text.</small></td></tr>
+    <tr><td>Cite a source that has a URL <span class="tag pw">house rule</span></td><td><code>a Bizottság első [zöld könyve](https://op.europa.eu/…)</code><small>Link the word that names the source rather than adding a separate reference.</small></td></tr>
+    <tr><td>Cite legislation</td><td><code>(az elektronikus információszabadságról szóló 2005. évi XC. törvény)</code><small>Never reformat statute numbers, years or document numbers.</small></td></tr>
+    <tr><td>Short quotation in the text</td><td><code>*"quoted words"*</code> or plain quotation marks<small>Italics mark quoted questions and answers in recent posts.</small></td></tr>
+    <tr><td>Longer quotation</td><td><pre><code>&gt; The quoted passage.
+&gt;
+&gt; — Author, *Title* (year)</code></pre></td></tr>
+  </tbody>
+</table>
+
+<h3 id="c-footnotes">Footnotes (endnotes)</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Footnote marker in the text</td><td><code>…a tárgymutatót.[^1]</code> or <code>…használata[^hunspell]</code><small>Put the marker after the punctuation. Labels can be numbers or words.</small></td></tr>
+    <tr><td>Footnote text (collected at the end of the post)</td><td><code>[^1]: Az értékek a második futásra vonatkoznak.</code><small>One definition per line, usually at the very end of the file; kramdown numbers them in order of first use.</small></td></tr>
+    <tr><td>Footnote that is a link</td><td><code>[^spacy]: [spaCy models](https://spacy.io/models)</code><small>Give the link a text; a bare URL breaks the house rule.</small></td></tr>
+    <tr><td>Footnote with several paragraphs</td><td><pre><code>[^long]: First paragraph.
+
+    Second paragraph, indented by four spaces.</code></pre></td></tr>
+  </tbody>
+</table>
+
+<h3 id="c-images">Images and attached files</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Cover image of the post</td><td>Put the file in <code>assets/images/original/</code> and set <code>image: file.jpg</code> in the front matter<small>The build makes a smaller copy in <code>assets/images/minified/</code>, which the post header uses.</small></td></tr>
+    <tr><td>Image inside the text</td><td><code>![Submarine near a cable](/assets/images/original/DALLE_submarine.jpg)</code></td></tr>
+    <tr><td>Image that scales with the screen</td><td><code>![alt text](/assets/images/original/file.png){:class="img-responsive"}</code></td></tr>
+    <tr><td>Attached file (PDF, slides)</td><td>Put it in <code>assets/files/</code> and link it: <code>[slides](/assets/files/file.pdf)</code></td></tr>
+  </tbody>
+</table>
+
+<h3 id="c-tables">Tables and numbers</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Table with number columns <span class="tag pw">house rule</span></td><td><pre><code>|döntés típusa|darabszám|méret|
+|---|---:|---:|
+|határozat|222.364|2,9 GB|</code></pre><small>Separator row required; number columns right-aligned with <code>---:</code>.</small></td></tr>
+    <tr><td>Numbers in a Hungarian post <span class="tag pw">house rule</span></td><td><code>222.364</code> · <code>0,5 MB</code> · <code>40%</code></td></tr>
+    <tr><td>Numbers in an English post <span class="tag pw">house rule</span></td><td><code>222,364</code> · <code>0.5 MB</code> · <code>40%</code></td></tr>
+    <tr><td>Values that never change format</td><td>Years, dates, statute and document numbers, numbers inside URLs: <code>2005. évi XC. törvény</code>, <code>COM(1998) 585</code></td></tr>
+  </tbody>
+</table>
+
+<h3 id="c-typo">Typography the converter changes</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Hungarian quotation marks „…”</td><td>Type them directly: <code>„idézet”</code><small>kramdown turns straight quotes into English-style curly ones: <code>"grep"</code> → “grep”, <code>'grep'</code> → ‘grep’ (checked on the live site).</small></td></tr>
+    <tr><td>En dash (–) and em dash (—)</td><td>Type the character, or <code>--</code> and <code>---</code><small>kramdown converts <code>--</code> and <code>---</code> between words; write <code>\-\-</code> to keep two hyphens.</small></td></tr>
+    <tr><td>Ellipsis (…)</td><td><code>…</code> or <code>...</code> (converted)</td></tr>
+    <tr><td>Literal <code>{{</code> or <code>{%</code> in the text</td><td><pre><code>{% raw %}{{ shown as typed }}{% endraw %}</code></pre><small>Jekyll treats <code>{{ }}</code> and <code>{% %}</code> as template code, even inside code blocks.</small></td></tr>
+  </tbody>
+</table>
+
+<h3 id="c-kramdown">kramdown extras</h3>
+<p class="note">These work on pubweb, not on GitHub (GitHub shows the markup as text).</p>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Table of contents of the post <span class="tag pw">pubweb</span></td><td><pre><code>* TOC
+{:toc}</code></pre><small>Built from the headings; the list item text (<code>TOC</code>) is replaced.</small></td></tr>
+    <tr><td>CSS class or attribute on a paragraph <span class="tag pw">pubweb</span></td><td><pre><code>This paragraph.
+{:.some-class}</code></pre></td></tr>
+    <tr><td>Abbreviation with hover explanation <span class="tag pw">pubweb</span></td><td><code>*[BHGY]: Bírósági Határozatok Gyűjteménye</code><small>Anywhere in the post; every BHGY in the text gets the explanation.</small></td></tr>
+    <tr><td>Definition list <span class="tag pw">pubweb</span></td><td><pre><code>BM25
+: a ranking formula for word search</code></pre></td></tr>
+    <tr><td>Markdown inside an HTML block <span class="tag pw">pubweb</span></td><td><code>&lt;div markdown="1"&gt; **bold** &lt;/div&gt;</code></td></tr>
+  </tbody>
+</table>
+
+<h3 id="c-traps">Traps and pre-publish checks</h3>
+<table>
+  <thead><tr><th>Desired effect</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td>Clean text pasted from Word or Google Docs</td><td>Remove export escapes: <code>https\://</code> → <code>https://</code>, <code>\_</code> → <code>_</code>, <code>www\.</code> → <code>www.</code></td></tr>
+    <tr><td>Keep a sentence together <span class="tag pw">house rule</span></td><td>No two-space hard line breaks inside a sentence</td></tr>
+    <tr><td>Separate paragraphs reliably</td><td>Always a blank line between paragraphs, headings, lists and tables</td></tr>
+    <tr><td>Check a post before publishing</td><td><code>python -I C:\Users\peter\.claude\skills\blog-post\check_post.py &lt;post.md&gt;</code><small>Reports front matter, bare URLs, export escapes, table separators, heading spaces, number style and unbalanced brackets.</small></td></tr>
+    <tr><td>Check the language switch after publishing</td><td>Open the post, click EN / HU and confirm the other version opens</td></tr>
+  </tbody>
+</table>
+
+</main>
+</body>
+</html>

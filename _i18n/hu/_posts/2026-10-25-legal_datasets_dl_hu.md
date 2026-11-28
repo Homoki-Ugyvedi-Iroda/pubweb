@@ -56,7 +56,7 @@ Szintén érdekes a jogi munka számára, de nem térek ki most a közzétett [u
 
 [Anonimizált határozatok keresője](https://eakta.birosag.hu/anonimizalt-hatarozatok)
 
-222.364 döntés, összesen kb. 12 GB eredeti (letöltési) méretében, 8 GB egyszerű szövegfájlra átalakítva (kereséshez stb.), az OBH által gazdagon biztosított metaadatokkal (rezumé, bíróság, kollégium, jogterület, jogszabályhelyek stb.). Ez "A" magyar jogi aranybánya, és rengeteg olyan információt lehet még belőle kinyerni, amelyeket a standard piaci adatbázis termékek nem nyújtanak. A kézi letöltése kissé hosszadalmas, de nem tiltott a gépi hozzáférés, így ha sok ügyvéd vagy robot úgy dönt, hogy márpedig letölti, akkor könnyen lehet, hogy a hozzáférés feltételei meg fognak változni.
+252.785 döntés (2026. november 22-i állapot), összesen kb. 11 GB eredeti (letöltési) méretében, 8 GB egyszerű szövegfájlra átalakítva (kereséshez stb.), az OBH által gazdagon biztosított metaadatokkal (rezumé, bíróság, kollégium, jogterület, jogszabályhelyek stb.). Ez "A" magyar jogi aranybánya, és rengeteg olyan információt lehet még belőle kinyerni, amelyeket a standard piaci adatbázis termékek nem nyújtanak. A kézi letöltése kissé hosszadalmas, de nem tiltott a gépi hozzáférés, így ha sok ügyvéd vagy robot úgy dönt, hogy márpedig letölti, akkor könnyen lehet, hogy a hozzáférés feltételei meg fognak változni.
 
 ### Gazdasági Versenyhivatal
 
@@ -141,3 +141,33 @@ Ezeket a kérdéseket csak akkor tudjuk megvizsgálni, és megérteni, ha ott va
 A következő posztban megnézzük, hogy a kereshetőként rendelkezésre álló szövegeket miként tudjuk gazdagítani, a szövegben való keresési képességeket javítani, pl. az ún. beágyazások (embedding) alkalmazásával, a jogi szövegekben való szemantikus keresési képességek fokozásával.
 
 A letöltésre használt programokat mindenki elő tudja állítani egy nagy nyelvi modell segítségével, de illusztrációként néhányat itt is elérhet az az olvasó, akit ez érdekel: [Homoki Ü. I. GitHub oldal](https://github.com/Homoki-Ugyvedi-Iroda/2026-10-25-legal_datasets_hu)
+
+*Kiegészítés 2026. november 28*: A BHGY számokat frissítettem G. Szabó Dániel jelzése alapján, amit ezúton is köszönök. Időközben a következő további jogilag releváns anyagokat is begyűjtöttem:
+
+### A Kúria jogegységi és kollégiumi anyagai
+
+A Kúria honlapján a jogegységi határozatok mellett a kollégiumok szakmai anyagai is elérhetőek, a listák saját darabszáma szerint összesen 1.426 tétel, mintegy 124 MB letöltve, 36 MB szövegesen. A letöltésük kb. egy órát vesz igénybe.
+
+|anyag típusa|darabszám|
+|---|---:|
+|[Hatályos jogegységi határozatok](https://kuria-birosag.hu/hu/jogegysegi-hatarozatok-hatalyos)|254|
+|[Folyamatban lévő jogegységi panasz- és jogegységi eljárások](https://kuria-birosag.hu/hu/jogegysegi-panasz-eljarasok)|30|
+|[Előzetes döntéshozatali eljárások](https://kuria-birosag.hu/hu/elozetes-donteshozatal)|23|
+|[Kollégiumi vélemények](https://kuria-birosag.hu/hu/kollvel)|176|
+|[Kollégiumi állásfoglalások](https://kuria-birosag.hu/hu/koll-allasfoglalasok)|144|
+|[Irányelvek](https://kuria-birosag.hu/hu/iranyelvek)|2|
+|[Joggyakorlat-elemző csoportok összefoglalói](https://kuria-birosag.hu/hu/joggyakorlat-elemzo-csoportok-osszefoglaloi)|76|
+|[Az új Ptk. Tanácsadó Testület véleményei](https://kuria-birosag.hu/hu/ptk)|35|
+|[Az új Pp. jogértelmezési kérdései](https://kuria-birosag.hu/hu/uj-pp-jogert)|82|
+|[CKOT állásfoglalások](https://kuria-birosag.hu/hu/ckot-allasfoglalasok)|593|
+|Konzultációs anyagok ([érvénytelenség](https://kuria-birosag.hu/hu/konz-ervenytelensegi), [Ptk.](https://kuria-birosag.hu/hu/konz-ptk-figy-csop))|11|
+
+### Az MKIK Választottbíróságának határozatai
+
+A Magyar Kereskedelmi és Iparkamara [Határozatok tárában](https://mkik.hu/hatarozatok-tara) 224 választottbírósági ítélet és végzés érhető el 2018 és 2024 között, jórészt kivonatos formában, elvi tételekkel. Mintegy 74 MB letöltve, 3,3 MB szövegesen, negyedóra alatt letölthető.
+
+### A Kormány jogszabálytervezetei
+
+A Kormány [dokumentumtárában](https://kormany.hu/dokumentumtar) a társadalmi egyeztetésre bocsátott jogszabálytervezetek is elérhetőek: jelenleg 2.829 tervezetcsomag (a tervezet, az indokolás, az előzetes hatásvizsgálati lap stb.), a lista szerint összesen kb. 2,6 GB. Ezekből eddig 200 csomagot töltöttem le, a letöltés folyamatban van.
+
+A fenti anyagok letöltésére alkalmas változattal, valamint a BHGY teljes letöltését ellenőrző javítással frissítettem a [GitHub oldalon](https://github.com/Homoki-Ugyvedi-Iroda/2026-10-25-legal_datasets_hu) elérhető programot is.

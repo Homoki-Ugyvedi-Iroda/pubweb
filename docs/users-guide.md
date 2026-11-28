@@ -43,3 +43,9 @@ Lássuk `Gemfile` és `_config.yml`:
 - `jekyll-feed`
 - `jekyll-multiple-languages-plugin`
 - `jekyll-paginate-v2`
+
+## Markdown formázási segédlet
+
+A bejegyzések formázásához külön segédlet készült: [Markdown Cheat Sheet](_markdown_cheatsheet.html) (angol nyelvű). Három része van: (A) az általános Markdown, (B) a GitHub sajátosságai és (C) a homoki.net bejegyzéseinek szabályai és buktatói (fájlnevek, front matter, belső és külső hivatkozások, lábjegyzetek, képek, számformátum).
+
+A segédlet HTML-fájl, ezért a GitHub csak a forráskódját mutatja. Olvasáshoz nyissuk meg böngészőben a helyi másolatból (pl. `D:\pubweb\docs\_markdown_cheatsheet.html`). Az aláhúzásjellel kezdődő fájlnevet a Jekyll kihagyja, így a segédlet nem kerül fel a weboldalra.

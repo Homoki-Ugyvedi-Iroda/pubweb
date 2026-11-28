@@ -15,6 +15,8 @@ tags:
   - evaluation
 ---
 
+(Translated from human written Hungarian into English by using Claude based on a unified glossary.)
+
 ## Search and information retrieval
 
 In the [previous blog post](/en/2026/11/09/cleaning_preprocessing_en.html) we looked at why and how we always have to transform and preprocess the court and authority decisions we download, to make our data suitable and ready for legal work.

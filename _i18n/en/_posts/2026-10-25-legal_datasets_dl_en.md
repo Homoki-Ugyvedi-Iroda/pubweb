@@ -12,6 +12,8 @@ tags:
   - download
 ---
 
+(Translated from human written Hungarian into English by using Claude based on a unified glossary.)
+
 It is very telling how the achievements of the EU-born open data initiative (or whatever it happens to be called) look to practising lawyers who want to exercise the rights the law gives them. What an interested lawyer, in-house counsel, etc. would want in such a case is access to as many public legal sources and decisions as possible, in a uniform and as searchable a form as possible.
 
 Of course, anyone can subscribe (and should subscribe!) to the well-known commercial legal databases, and choose according to taste whether the user interface that was fashionable ten or twenty years ago is closer to their heart. Personally, I like neither: my sensitivity to user experience got stuck somewhere in the late eighties, with command-line interfaces. For me, the real pain has always been that I cannot properly integrate the data I need for my work into rapidly changing workflows. So the content of the paid databases is excellent and worth every penny, but my access needs are so specific that no single standard piece of software can meet them.
@@ -56,7 +58,7 @@ Also interesting for legal work, but not covered now, are the [data published at
 
 [Search for anonymised decisions](https://eakta.birosag.hu/anonimizalt-hatarozatok)
 
-222,364 decisions, about 12 GB in original (download) size, 8 GB converted to plain text files (for searching etc.), with rich metadata provided by the OBH (National Office for the Judiciary): summary, court, division, area of law, cited statutory provisions, etc. This is "the" Hungarian legal goldmine, and a great deal of information can still be extracted from it that the standard commercial database products do not provide. Downloading it manually is somewhat tedious, but automated access is not prohibited, so if many lawyers or robots decide to download it anyway, the terms of access may well change.
+252,785 decisions (as of 22 November 2026), about 11 GB in original (download) size, 8 GB converted to plain text files (for searching etc.), with rich metadata provided by the OBH (National Office for the Judiciary): summary, court, division, area of law, cited statutory provisions, etc. This is "the" Hungarian legal goldmine, and a great deal of information can still be extracted from it that the standard commercial database products do not provide. Downloading it manually is somewhat tedious, but automated access is not prohibited, so if many lawyers or robots decide to download it anyway, the terms of access may well change.
 
 ### Hungarian Competition Authority (GVH)
 
@@ -141,3 +143,33 @@ We can examine and understand these questions only if we have in front of us at 
 In the next post we will look at how the texts available in searchable form can be enriched and how search capabilities can be improved, e.g. by using so-called embeddings to enhance semantic search in legal texts.
 
 Anyone can produce the programs used for downloading with the help of a large language model, but as an illustration, interested readers can find some of them here: [Homoki Law Office GitHub page](https://github.com/Homoki-Ugyvedi-Iroda/2026-10-25-legal_datasets_hu)
+
+*Addendum 28 November 2026*: I have updated the BHGY figures following a note from Dániel G. Szabó, for which I am grateful. In the meantime I have also collected the following further legally relevant material:
+
+### Legal uniformity and division material of the Curia
+
+Besides the legal uniformity decisions, the website of the Curia (the Supreme Court of Hungary) also publishes the professional material of its divisions: 1,426 items in total according to the lists' own counts, about 124 MB downloaded and 36 MB as text. Downloading them takes about an hour.
+
+|type of material|count|
+|---|---:|
+|[Legal uniformity decisions in force](https://kuria-birosag.hu/hu/jogegysegi-hatarozatok-hatalyos)|254|
+|[Pending legal uniformity complaint and legal uniformity proceedings](https://kuria-birosag.hu/hu/jogegysegi-panasz-eljarasok)|30|
+|[Preliminary ruling references](https://kuria-birosag.hu/hu/elozetes-donteshozatal)|23|
+|[Division opinions](https://kuria-birosag.hu/hu/kollvel)|176|
+|[Division position statements](https://kuria-birosag.hu/hu/koll-allasfoglalasok)|144|
+|[Guidelines](https://kuria-birosag.hu/hu/iranyelvek)|2|
+|[Summaries of the case-law analysis groups](https://kuria-birosag.hu/hu/joggyakorlat-elemzo-csoportok-osszefoglaloi)|76|
+|[Opinions of the Advisory Board on the new Civil Code](https://kuria-birosag.hu/hu/ptk)|35|
+|[Questions of interpretation of the new Code of Civil Procedure](https://kuria-birosag.hu/hu/uj-pp-jogert)|82|
+|[CKOT position statements](https://kuria-birosag.hu/hu/ckot-allasfoglalasok)|593|
+|Consultation material ([invalidity](https://kuria-birosag.hu/hu/konz-ervenytelensegi), [Civil Code](https://kuria-birosag.hu/hu/konz-ptk-figy-csop))|11|
+
+### Decisions of the MKIK Arbitration Court
+
+The [archive of decisions](https://mkik.hu/hatarozatok-tara) of the Hungarian Chamber of Commerce and Industry (MKIK) holds 224 arbitration awards and orders from 2018 to 2024, mostly as summaries with headnotes. About 74 MB downloaded and 3.3 MB as text; they can be downloaded in a quarter of an hour.
+
+### Draft legislation of the Government
+
+The Government's [document repository](https://kormany.hu/dokumentumtar) also holds the draft legislation put to public consultation: currently 2,829 draft packages (the draft, its justification, the preliminary impact assessment sheet, etc.), about 2.6 GB in total according to the list. So far I have downloaded 200 packages; the download is in progress.
+
+I have also updated the program on the [GitHub page](https://github.com/Homoki-Ugyvedi-Iroda/2026-10-25-legal_datasets_hu): it can now download the material above, and it checks that the BHGY download is complete.
