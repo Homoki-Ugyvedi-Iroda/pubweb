@@ -19,8 +19,6 @@ A Debreceni Egyetem [Debreceni Compliance Akadémiája](https://compliance.unide
 
 ## Bevezető
 
-A biztonság kedvéért rögzítem, amit mondok: most bizonyítékot készítek magamról.
-
 Nem tételes jogi elemzést szeretnék adni. A büntetőeljárásban egészen más részletekről kellene beszélni, mint a polgári perben. Inkább azt vizsgálom, hogy miben más a deepfake, a mesterséges intelligencia által generált bizonyíték problémája a digitális bizonyítékok eddig ismert problémáihoz képest, és mi változott ezen a téren az elmúlt öt évben.
 
 Hogy ne csak doktriner kérdéseket tegyek fel, megvizsgáltam a [Bírósági Határozatok Gyűjteményét](https://eakta.birosag.hu/anonimizalt-hatarozatok) (BHGY). A mintegy 250 ezer közzétett döntést a jogirodalom nem tudja egyenként feldolgozni, de gépi segítséggel meg lehet nézni, hol és hogyan merültek fel ezek a kérdések a valós ügyekben.
