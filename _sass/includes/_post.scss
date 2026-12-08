@@ -82,4 +82,12 @@
     object-fit: cover;
     border-radius: 0;
   }
+
+  // Slides, charts and tables must be shown whole, never cropped.
+  .post-content img.slide {
+    max-height: none;
+    height: auto;
+    object-fit: contain;
+    margin: 16px auto;
+  }
 }

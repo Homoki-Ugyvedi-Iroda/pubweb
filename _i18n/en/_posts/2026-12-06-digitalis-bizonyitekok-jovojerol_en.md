@@ -59,7 +59,7 @@ In the last few years we have also seen that generative AI tools can produce rea
 
 That is why digital evidence cannot be assessed on its own either. There is no theoretical solution for spotting a single changed bit from the bit itself: we have to look at the whole context, just as examining the context is a significant part of an expert's work. Provenance, that is, where the evidence comes from and how it was created, is itself part of the evidence. What matters is not only what is on the audio recording, but also where it came from, who made it and with what device.
 
-![The life of a recording: every station leaves a trace](/assets/images/original/20261202_DCA_dia07.png){:class="img-responsive"}
+![The life of a recording: every station leaves a trace](/assets/images/original/20261202_DCA_dia07.png){:class="img-responsive slide"}
 
 The problem is that this data gets damaged or lost. The situation is quite different if someone presents a video recording, but the original has already had to be deleted, and we know nothing about how it was created. Evidence cannot be interpreted in a vacuum. The sound source, the recording device, the converter turning sound into bits all leave their own specific traces. If we can examine them, forgery can very probably be ruled out. The more elements are missing, the less reliable the digital evidence becomes.
 
@@ -83,15 +83,15 @@ With the help of machines I examined the 225,402 decisions (2002–2026) publish
 
 In total I found 6,223 decisions in which someone challenged digital evidence (2,345 criminal, 3,878 civil and administrative cases). The reassuring finding is that there is no increasing trend in the proportion of objections so far. The share of "it was forged, cut" type objections is rather decreasing: in criminal cases from 24% to 16%, in civil and administrative cases from 33% to 17%. Past performance is of course no guarantee for the future, but at present the published decisions show no sign of more and more such objections burdening the courts. And I did not find a single decision in which evidence forged with AI had been submitted.
 
-![No "forgery wave" in the decisions (slide in Hungarian)](/assets/images/original/20261202_DCA_dia10.png){:class="img-responsive"}
+![No "forgery wave" in the decisions (slide in Hungarian)](/assets/images/original/20261202_DCA_dia10.png){:class="img-responsive slide"}
 
 The next chart shows separately for criminal and civil cases what kind of digital evidence was challenged: audio recordings, video and camera footage, system logs, tachograph data, call lists and so on. In criminal cases, typically audio and video recordings and interception material recorded by the authorities come before the court; in civil cases, rather documents, system data, e-mails and photos brought by the parties.
 
-![What comes before the court? (slide in Hungarian)](/assets/images/original/20261202_DCA_dia11.png){:class="img-responsive"}
+![What comes before the court? (slide in Hungarian)](/assets/images/original/20261202_DCA_dia11.png){:class="img-responsive slide"}
 
 It is also interesting who challenged what and with what success. In criminal proceedings, a "successful objection" also covers the case where the defence brings evidence and the prosecutor objects to it successfully. So the data do not show how often defence lawyers successfully challenged the prosecution's evidence, but how often objections in general led to success. There is a significant difference between the two types of proceedings: in criminal cases roughly every fifth objection (19%), in civil and administrative cases roughly every third objection (34%) was successful. This follows from the nature of the proceedings and supports what we suspected: in civil proceedings it is much easier to challenge evidence successfully.
 
-![What is challenged, and how successfully? (slide in Hungarian)](/assets/images/original/20261202_DCA_dia12.png){:class="img-responsive"}
+![What is challenged, and how successfully? (slide in Hungarian)](/assets/images/original/20261202_DCA_dia12.png){:class="img-responsive slide"}
 
 ## The "invisible" digital details: audio recordings
 
@@ -101,11 +101,11 @@ If someone makes an audio recording near the electricity grid, or with a device 
 
 As a test, I also made a recording while sitting at my computer writing the presentation. It clearly shows the harmonics at multiples of 50 Hz (100, 150, 200 Hz). If an audio recording is cut, or was not made when claimed, this noise, inaudible to the ear, can expose the manipulation even if there is no click and nothing is visible in the waveform. The method cannot always be used (for example with a mobile recorder), but this trace can be found in relatively many cases.
 
-![The hum of the electricity grid on my own recording (slide in Hungarian)](/assets/images/original/20261202_DCA_dia14.png){:class="img-responsive"}
+![The hum of the electricity grid on my own recording (slide in Hungarian)](/assets/images/original/20261202_DCA_dia14.png){:class="img-responsive slide"}
 
 A much more trivial case: if someone cuts an audio recording by copy-and-paste, and two passages match perfectly in all their harmonics, that also indicates manipulation, even if it is a recording of a quiet moment. Human speech never repeats itself perfectly.
 
-![The trap of audio editing (copy-paste) (slide in Hungarian)](/assets/images/original/20261202_DCA_dia15.png){:class="img-responsive"}
+![The trap of audio editing (copy-paste) (slide in Hungarian)](/assets/images/original/20261202_DCA_dia15.png){:class="img-responsive slide"}
 
 I did not find any published decision based on an analysis of the grid hum. In some cases, the expert could not take a position on whether the recording was continuous. In one case (Pécs Regional Court Bf.93/2018/24.), in the absence of the originals the expert could not state beyond doubt whether the audio recordings submitted by the victim contained cuts. In another case, the same conclusion sounded more definite: according to the expert, the recording was "very probably" a single, continuous recording without traces of later manipulation (Budapest Regional Court of Appeal Kbf.32/2017/8.).
 
@@ -115,19 +115,19 @@ For an audio recording copied onto a CD, the expert even stated that such an int
 
 Everyone's phone contains millions of tiny photodiodes. On top of each, a microlens collects the light, and a colour filter lets through only red, green or blue light. Beneath them, a semiconductor layer conducts and collects the information.
 
-![The structure of an image sensor (slide in Hungarian)](/assets/images/original/20261202_DCA_dia17.png){:class="img-responsive"}
+![The structure of an image sensor (slide in Hungarian)](/assets/images/original/20261202_DCA_dia17.png){:class="img-responsive slide"}
 
 The colour filters are arranged in an RGGB pattern: one red, two green and one blue filter repeat. This is called the Bayer mosaic, and from it the device produces, by interpolation (*demosaicing*), the colour image we see. This has its own regularity, while images and videos generated as deepfakes do not show the same characteristics. Most deepfake models today do not aim to deceive experts, but to produce content that is credible to laypeople. Of course, it cannot be ruled out that there will be tools, or that a skilled person will put together a custom solution, where this interpolation trace is not missing.
 
-![Bayer interpolation and colour filter array (slide in Hungarian)](/assets/images/original/20261202_DCA_dia18.png){:class="img-responsive"}
+![Bayer interpolation and colour filter array (slide in Hungarian)](/assets/images/original/20261202_DCA_dia18.png){:class="img-responsive slide"}
 
 I took the next picture with my phone in RAW format. Heavily magnified, it shows that the image is in fact made up of red, green and blue pixels of different intensity. On the right, the same detail is shown in JPEG, interpolated.
 
-![Magnified detail of a RAW and a JPEG image](/assets/images/original/20261202_DCA_dia20.png){:class="img-responsive"}
+![Magnified detail of a RAW and a JPEG image](/assets/images/original/20261202_DCA_dia20.png){:class="img-responsive slide"}
 
 This has another significance too: every digital camera device has its own fingerprint (*Photo Response Non-Uniformity*, PRNU). Because of tiny manufacturing differences in the photodiodes, the microlenses and the silicon chip, every pixel has a slightly different sensitivity, and this appears in the same way on every recording. With the same phone I took two pictures of two completely different objects, and I was able to show that they had been made with the same sensor.
 
-![Detecting PRNU on two of my own pictures (slide in Hungarian)](/assets/images/original/20261202_DCA_dia21.png){:class="img-responsive"}
+![Detecting PRNU on two of my own pictures (slide in Hungarian)](/assets/images/original/20261202_DCA_dia21.png){:class="img-responsive slide"}
 
 So digital technology makes taking pictures simpler, but if we go into the details we find small things we ignore in everyday life, which can mean additional evidence for an expert. These traces can expose a generated image even if the original has been deleted. I found no example in the published decisions concerning the Bayer mosaic, demosaicing or PRNU.
 
@@ -155,7 +155,7 @@ Let us not forget cloud providers either, among which, unfortunately, EU provide
 
 One direction for a solution is standardisation. Several standards have been adopted in recent years: some on capturing and preserving digital evidence, some on the whole of the forensic expert's work, and some on recording the origin and changes of an image in machine-readable form. I found no reference to any of them in published Hungarian court decisions.
 
-![Standards: how to capture and assess? (slide in Hungarian)](/assets/images/original/20261202_DCA_dia31.png){:class="img-responsive"}
+![Standards: how to capture and assess? (slide in Hungarian)](/assets/images/original/20261202_DCA_dia31.png){:class="img-responsive slide"}
 
 Cameras are also increasingly expected to record traceable additional information that remains part of the evidence even if I forward only the image. These are artificially embedded fingerprints and watermarks that show when and how the recording was made. This of course also raises privacy questions. On newer, typically high-end phones (for example the Google Pixel 10), the camera itself already signs the image.
 

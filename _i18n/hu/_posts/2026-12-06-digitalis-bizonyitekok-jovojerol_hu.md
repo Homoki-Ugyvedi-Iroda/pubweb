@@ -57,7 +57,7 @@ Az utóbbi néhány évben azt is látjuk, hogy generatív MI-eszközökkel val�
 
 Ezért a digitális bizonyítékot sem lehet önmagában értékelni. Annak nincs elméleti megoldása, hogy egyetlen megváltoztatott bitet magából a bitből észrevegyünk: az egész környezetet kell néznünk, ahogy a szakértői munkának is jelentős része a környezet vizsgálata. A proveniencia, vagyis hogy honnan származik a bizonyíték és hogyan jött létre, maga is a bizonyíték része. Nem csak az számít, mi van a hangfelvételen, hanem az is, honnan jött, ki készítette, milyen eszközzel.
 
-![Egy felvétel életútja: minden állomás nyomot hagy](/assets/images/original/20261202_DCA_dia07.png){:class="img-responsive"}
+![Egy felvétel életútja: minden állomás nyomot hagy](/assets/images/original/20261202_DCA_dia07.png){:class="img-responsive slide"}
 
 A gond az, hogy ezek az adatok sérülnek, elvesznek. Egészen más a helyzet, ha valaki bemutat egy videofelvételt, de az eredetit már törölni kellett, és semmit nem tudunk arról, hogyan jött létre. A bizonyítékot nem lehet vákuumban értelmezni. A hangforrás, a felvevőeszköz, a hangot bitekké alakító átalakító mind-mind sajátos nyomot hagy. Ha ezeket meg tudjuk vizsgálni, a hamisítást nagy valószínűséggel ki lehet zárni. Minél több elem hiányzik, annál kevésbé lesz megbízható a digitális bizonyíték.
 
@@ -81,15 +81,15 @@ A BHGY-ben közzétett 225.402 döntést (2002–2026) vizsgáltam gépi segíts
 
 Összesen 6.223 olyan döntést találtam, amelyben valaki vitatta a digitális bizonyítékot (ebből 2.345 büntető-, 3.878 polgári és közigazgatási ügy). A megnyugtató az, hogy a kifogások arányában egyelőre nem látszik növekvő tendencia. A „hamisították, megvágták” típusú kifogás aránya inkább csökken: büntetőügyekben 24%-ról 16%-ra, polgári és közigazgatási ügyekben 33%-ról 17%-ra. A múltbeli teljesítmény persze nem garancia a jövőre, de a közzétett döntésekben jelenleg nincs nyoma annak, hogy egyre több ilyen kifogás terhelné a bíróságokat. Olyan döntést pedig, amelyben MI-vel hamisított bizonyítékot nyújtottak volna be, egyet sem találtam.
 
-![Nincs „hamisítási hullám” a döntésekben](/assets/images/original/20261202_DCA_dia10.png){:class="img-responsive"}
+![Nincs „hamisítási hullám” a döntésekben](/assets/images/original/20261202_DCA_dia10.png){:class="img-responsive slide"}
 
 A következő ábra a büntető- és a polgári ügyeket különválasztva mutatja, milyen digitális bizonyítékot vitattak: hangfelvételt, videó- és kamerafelvételt, rendszernaplót, tachográf adatait, híváslistát és így tovább. Büntetőügyben jellemzően a hatóságok által rögzített hang- és képfelvételek, lehallgatások anyagai, polgári ügyben inkább a felek által hozott iratok, rendszeradatok, e-mailek, fotók kerülnek a bíróság elé.
 
-![Mi kerül a bíróság elé?](/assets/images/original/20261202_DCA_dia11.png){:class="img-responsive"}
+![Mi kerül a bíróság elé?](/assets/images/original/20261202_DCA_dia11.png){:class="img-responsive slide"}
 
 Érdekes az is, ki mit vitatott és milyen sikerrel. A büntetőeljárásban a „sikeres kifogás” azt is jelenti, ha a védő hoz bizonyítékot, és az ügyész kifogásolja sikerrel. Az adatok tehát nem azt mutatják, hogy a védők milyen arányban kifogásolták sikeresen az ügyészség bizonyítékait, hanem azt, hogy a kifogások általában milyen arányban vezettek eredményre. Jelentős a különbség a két eljárástípus között: büntetőügyben nagyjából minden ötödik (19%), polgári és közigazgatási ügyben nagyjából minden harmadik (34%) kifogás járt sikerrel. Ez az eljárások sajátosságából következik, és alátámasztja azt, amit sejtettünk: polgári eljárásban jóval könnyebb sikerrel kifogásolni a bizonyítékokat.
 
-![Mit vitatnak, és mennyire sikerrel?](/assets/images/original/20261202_DCA_dia12.png){:class="img-responsive"}
+![Mit vitatnak, és mennyire sikerrel?](/assets/images/original/20261202_DCA_dia12.png){:class="img-responsive slide"}
 
 ## A „láthatatlan” digitális részletek: hangfelvételek
 
@@ -99,11 +99,11 @@ Ha valaki az elektromos hálózat közelében, vagy a hálózatra csatlakoztatot
 
 Próbaképpen én is készítettem egy felvételt, miközben a számítógép mellett ülve az előadást írtam. Ezen is jól látszanak az 50 Hz többszörösein (100, 150, 200 Hz-en) megjelenő felharmonikusok. Ha egy hangfelvételt összevágnak, vagy nem akkor készült, amikor állítják, ez a fül számára nem hallható zaj leleplezheti a manipulációt akkor is, ha nincs kattanás, és a hanghullámokon sem látszik semmi. A módszer nem mindig alkalmazható (például mobil felvevő esetén), de viszonylag sok esetben megtalálható ez a nyom.
 
-![A villamosenergia-hálózat zümmögése egy saját hangfelvételen](/assets/images/original/20261202_DCA_dia14.png){:class="img-responsive"}
+![A villamosenergia-hálózat zümmögése egy saját hangfelvételen](/assets/images/original/20261202_DCA_dia14.png){:class="img-responsive slide"}
 
 Egy jóval triviálisabb eset: ha valaki másolás-beillesztéssel vág meg egy hangfelvételt, és két részlet minden felharmonikusában tökéletesen megegyezik, az szintén manipulációra utal, akár egy csendes pillanat felvételéről van szó. Az emberi beszéd soha nem ismétlődik tökéletesen.
 
-![A hangvágás (másolás-beillesztés) csapdája](/assets/images/original/20261202_DCA_dia15.png){:class="img-responsive"}
+![A hangvágás (másolás-beillesztés) csapdája](/assets/images/original/20261202_DCA_dia15.png){:class="img-responsive slide"}
 
 A közzétett döntésekben nem találtam olyat, amely a hálózati zümmögés vizsgálatára épült volna. Néhány ügyben a szakértő nem tudott állást foglalni abban, hogy a felvétel folyamatos-e. Egy ügyben (Pécsi Törvényszék Bf.93/2018/24.) a szakértő a sértett által csatolt hangfelvételekről az eredetik hiányában nem tudott kétséget kizáróan nyilatkozni, vannak-e bennük vágások. Más esetben ugyanez a következtetés határozottabban hangzott: a szakértő szerint a felvétel „nagy valószínűséggel” egyszeri, folyamatos rögzítés volt, utólagos manipuláció nyoma nélkül (Fővárosi Ítélőtábla Kbf.32/2017/8.).
 
@@ -113,19 +113,19 @@ Egy CD-re másolt hangfelvétel esetén a szakértő azt is kijelentette, hogy i
 
 Mindenki telefonjában több millió apró fotodióda van. Mindegyik tetején egy mikrolencse gyűjti össze a fényt, és egy színszűrő csak a vörös, a zöld vagy a kék fényt engedi át. Alattuk a félvezető réteg vezeti el és gyűjti be az információt.
 
-![A képérzékelő felépítése](/assets/images/original/20261202_DCA_dia17.png){:class="img-responsive"}
+![A képérzékelő felépítése](/assets/images/original/20261202_DCA_dia17.png){:class="img-responsive slide"}
 
 A színszűrők elrendezése RGGB-minta: egy vörös, két zöld és egy kék szűrő ismétlődik. Ezt hívják Bayer-mozaiknak, és ebből állítja elő interpolációval (*demosaicing*) a készülék azt a színes képet, amelyet látunk. Ennek megvan a maga szabályossága, a deepfake-kel generált képeken és videókon viszont nem ugyanezek a jellemzők jönnek létre. A deepfake-modellek többségének ma nem az a célja, hogy a szakértőket megtévesszék, hanem hogy a laikusok számára hihető tartalmat állítsanak elő. Persze nem kizárható, hogy lesznek olyan eszközök, vagy egy hozzáértő egyedileg összeállít olyan megoldást, amelynél ez az interpolációs nyom nem hiányzik.
 
-![Bayer-interpoláció és színszűrő-tömb](/assets/images/original/20261202_DCA_dia18.png){:class="img-responsive"}
+![Bayer-interpoláció és színszűrő-tömb](/assets/images/original/20261202_DCA_dia18.png){:class="img-responsive slide"}
 
 A következő képet a telefonommal készítettem RAW formátumban. Erősen kinagyítva látszik, hogy a kép valójában eltérő erősségű vörös, zöld és kék képpontokból áll össze. Jobbra ugyanez a részlet látható JPEG-ben, interpolálva.
 
-![RAW és JPEG kép kinagyított részlete](/assets/images/original/20261202_DCA_dia20.png){:class="img-responsive"}
+![RAW és JPEG kép kinagyított részlete](/assets/images/original/20261202_DCA_dia20.png){:class="img-responsive slide"}
 
 Ennek van egy másik jelentősége is: minden digitális fényképezőeszköznek sajátos ujjlenyomata van (*Photo Response Non-Uniformity*, PRNU). A fotodiódák, a mikrolencsék, a szilíciumlapka gyártásából fakadó apró eltérések miatt minden képpont kicsit másként érzékeny, és ez minden felvételen ugyanúgy megjelenik. Ugyanazzal a telefonnal két felvételt készítettem két teljesen más tárgyról, és ki tudtam mutatni, hogy ugyanazzal az érzékelővel készültek.
 
-![A PRNU kimutatása két saját felvételen](/assets/images/original/20261202_DCA_dia21.png){:class="img-responsive"}
+![A PRNU kimutatása két saját felvételen](/assets/images/original/20261202_DCA_dia21.png){:class="img-responsive slide"}
 
 A digitális bizonyíték tehát egyszerűsíti a kép elkészítését, de ha belemegyünk a részletekbe, olyan apróságokat találunk, amelyekkel a hétköznapokban nem foglalkozunk, a szakértő számára viszont plusz bizonyítékot jelenthetnek. Ezek a nyomok akkor is lebuktathatnak egy generált képet, ha az eredetit kitörölték. A Bayer-mozaikra, a demozaikolásra vagy a PRNU-ra a közzétett döntésekben nem találtam példát.
 
@@ -153,7 +153,7 @@ Ne feledkezzünk meg a felhőszolgáltatókról sem, amelyek között sajnos nem
 
 Az egyik megoldási irány a szabványosítás. Az elmúlt években több szabványt is elfogadtak: van, amelyik a digitális bizonyíték rögzítésére és megőrzésére, van, amelyik a szakértői munka egészére, és van, amelyik a kép eredetének és változásainak gépi nyilvántartására vonatkozik. A magyar közzétett bírósági döntésekben egyikükre sem találtam hivatkozást.
 
-![Szabványok: hogyan rögzítsük és értékeljük?](/assets/images/original/20261202_DCA_dia31.png){:class="img-responsive"}
+![Szabványok: hogyan rögzítsük és értékeljük?](/assets/images/original/20261202_DCA_dia31.png){:class="img-responsive slide"}
 
 A kameráktól is egyre inkább elvárják, hogy olyan, végigkövethető többletinformációt rögzítsenek, amely akkor is a bizonyíték része marad, ha csak a képet küldöm tovább. Ilyenek a mesterségesen beépített ujjlenyomatok, vízjelek, amelyekből követhető, hogy a felvétel mikor és hogyan készült. Ennek persze magánszférát érintő kérdései is vannak. Az újabb, jellemzően csúcskategóriás telefonok (például a Google Pixel 10) kamerája már maga írja alá a képet.
 
